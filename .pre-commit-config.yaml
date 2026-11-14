@@ -1,8 +1,8 @@
 ---
 files: |
   (?x)^(
-    .github/sync-upstream|
-    .github/workflows/sync-upstream.yml
+    \.github/sync-upstream|
+    \.github/workflows/sync-upstream\.yml
   )$
 
 repos:
