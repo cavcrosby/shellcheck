@@ -267,7 +267,7 @@ To run ShellCheck via [pre-commit](https://pre-commit.com/), add the hook to you
 ```
 repos:
 -   repo: https://github.com/cavcrosby/shellcheck-precommit
-    rev: v0.13.0
+    rev: v0.14.0
     hooks:
     -   id: shellcheck
 #       args: ["--severity=warning"]  # Optionally only show errors and warnings
